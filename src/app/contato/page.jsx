@@ -2,8 +2,10 @@
 export default function Contato() {
     return(
         <div>
-            <h1>Contato</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, odit necessitatibus! Asperiores tenetur ex doloremque nemo dolore minima magnam ipsam quas voluptas voluptates, quam, laudantium, necessitatibus illum iure modi beatae.</p>
+            <h1>Sobre</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam nobis excepturi culpa delectus.
+                 Reprehenderit, quo ipsam repellat odio sint excepturi minima ex magnam asperiores laudantium earum,
+                 cupiditate quidem reiciendis temporibus.</p>
         </div>
-    )
+    );
 }

@@ -2,8 +2,10 @@
 export default function Login() {
     return(
         <div>
-            <h1>Login</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit explicabo, iste tempora sapiente praesentium culpa, cupiditate sint rerum, aliquid animi maxime fugiat perferendis harum non esse quas dolor iusto modi.</p>
+            <h1>Sobre</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam nobis excepturi culpa delectus.
+                 Reprehenderit, quo ipsam repellat odio sint excepturi minima ex magnam asperiores laudantium earum,
+                 cupiditate quidem reiciendis temporibus.</p>
         </div>
-    )
+    );
 }
